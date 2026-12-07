@@ -1,7 +1,11 @@
 # Escape the Woods
 *An escape room adventure game made with p5.js*
 
-![Escape the Woods screenshot](screenshot.png)
+![Escape the Woods screenshot1](EtWss1.png) 
+
+![Escape the Woods screenshot2](EtWss2.png)
+
+![Escape the Woods screenshot3](EtWss3.png) 
 
 ## About
 *Your car breaks down at 2:45 a.m. on a dark back road, and you have to explore the woods, a cabin and an abandoned gas station while avoiding the creepy figures who live there. 
