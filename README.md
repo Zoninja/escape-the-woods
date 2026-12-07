@@ -14,7 +14,7 @@ To escape, find a flashlight to light your way and the tow truck's key, then mak
 Made for *Programming for Digital Media* at the University of Central Florida as **Project 1: Adventure Game**.
 
 ## How to Play
-- ▶️ **[Play it in your browser](https://editor.p5js.org/Zoninja/full/QnToey-LQ)**
+- **[Play it in your browser](https://editor.p5js.org/Zoninja/full/QnToey-LQ)**
 - **Controls:** *left-click to advance story, space to pick up items and arrow keys to move between areas.*
 - **Goal:** *[Find the keys to the truck and escape the woods!]*
 
