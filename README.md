@@ -36,4 +36,5 @@ Made for *Programming for Digital Media* at the University of Central Florida as
 
 ## Credits
 Made by **Azon Bonifacio** · [Portfolio](https://zoninja.github.io/Portfolio/)
-*Images were created using Nano Banana and edited on Photoshop.*
+* **Images** Created using Nano Banana and edited on Photoshop.
+* **Sound effects and Music** [[Freesound.org](https://freesound.org/)
